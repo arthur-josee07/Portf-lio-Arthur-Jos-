@@ -6,7 +6,7 @@ O site apresenta minha trajetória acadêmica, habilidades técnicas, projetos d
 ## 🔗 Link do Projeto (GitHub Pages)
 
 Acesse a versão publicada em:  
-👉 **https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/**
+(https://arthur-josee07.github.io/Portf-lio-Arthur-Jos-/)
 
 *(Lembre-se de substituir pelo link real após ativar o GitHub Pages na raiz da branch `main`.)*
 
